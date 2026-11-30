@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Git &amp; GitHub Bootcamp — Kurulum Rehberi</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="badge">Bootcamp Ön Hazırlık</span>
+        <h1>Git &amp; GitHub Kurulum Rehberi</h1>
+        <p class="subtitle">
+          Aşağıdan önce <strong>GitHub Hesabı Açma</strong> adımını tamamlayın, ardından kendi işletim sisteminizi seçip adımları görsellerle takip edin.
+        </p>
+      </div>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Temayı değiştir">
+        <span class="theme-icon" aria-hidden="true">🌙</span>
+        <span class="theme-label">Koyu Tema</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Ana Seçim Kartları / Sekmeler -->
+    <nav class="tab-grid" aria-label="Kurulum Bölümleri">
+      <button class="tab-btn active" data-tab="github" type="button">
+        <span class="tab-step">Adım 1</span>
+        <span class="tab-title">GitHub Hesabı Açma</span>
+        <span class="tab-desc">Herkes için ortak</span>
+      </button>
+      <button class="tab-btn" data-tab="windows" type="button">
+        <span class="tab-step">Adım 2</span>
+        <span class="tab-title">Windows Kurulumu</span>
+        <span class="tab-desc">Git + Git Bash</span>
+      </button>
+      <button class="tab-btn" data-tab="macos" type="button">
+        <span class="tab-step">Adım 2</span>
+        <span class="tab-title">macOS Kurulumu</span>
+        <span class="tab-desc">Terminal / Xcode Tools</span>
+      </button>
+      <button class="tab-btn" data-tab="linux" type="button">
+        <span class="tab-step">Adım 2</span>
+        <span class="tab-title">Linux Kurulumu</span>
+        <span class="tab-desc">Ubuntu, Fedora, Arch</span>
+      </button>
+      <button class="tab-btn" data-tab="ayarlar" type="button">
+        <span class="tab-step">Adım 3</span>
+        <span class="tab-title">İlk Ayarlar &amp; Kontrol</span>
+        <span class="tab-desc">Herkes için zorunlu</span>
+      </button>
+    </nav>
+
+    <!-- 1. GITHUB HESABI AÇMA -->
+    <section id="tab-github" class="tab-panel active">
+      <div class="panel-header">
+        <h2>1. GitHub Hesabı Oluşturma</h2>
+        <p>Bootcamp boyunca projelerimizi GitHub'a yükleyeceğimiz için ücretsiz bir GitHub hesabına ihtiyacınız var.</p>
+      </div>
+
+      <article class="step-card">
+        <div class="step-head">
+          <span class="step-num">1</span>
+          <h3>GitHub ana sayfasına gidin</h3>
+        </div>
+        <p>
+          Tarayıcınızdan <a href="https://github.com" target="_blank" rel="noopener">github.com</a> adresini açın ve sağ üstteki <strong>Sign up</strong> butonuna tıklayın.
+        </p>
+        <figure class="shot-box" data-file="images/github-1.png">
+          <img src="images/github-1.png" alt="GitHub ana sayfasında Sign up butonu" />
+          <figcaption>GitHub ana sayfası — Sign up butonu</figcaption>
+        </figure>
+      </article>
+
+      <article class="step-card">
+        <div class="step-head">
+          <span class="step-num">2</span>
+          <h3>E-posta, şifre ve kullanıcı adı belirleyin</h3>
+        </div>
+        <p>
+          Aktif kullandığınız bir e-posta adresi, güçlü bir şifre ve profesyonel görünümlü bir kullanıcı adı (username) girin.
+        </p>
+        <div class="callout tip">
+          <strong>İpucu:</strong> Kullanıcı adınız ileride CV'nizde ve portfolyonuzda yer alacak (<code>github.com/kullanici-adiniz</code>), buna göre seçmeniz faydalı olur.
+        </div>
+        <figure class="shot-box" data-file="images/github-2.png">
+          <img src="images/github-2.png" alt="GitHub kayıt formu ekranı" />
+          <figcaption>E-posta, şifre ve kullanıcı adı alanları</figcaption>
+        </figure>
+      </article>
+
+      <article class="step-card">
+        <div class="step-head">
+          <span class="step-num">3</span>
+          <h3>E-posta doğrulamasını tamamlayın</h3>
+        </div>
+        <p>
+          Güvenlik bulmacasını çözdükten sonra e-posta adresinize gelen <strong>8 haneli doğrulama kodunu</strong> ekrana girin.
+        </p>
+        <figure class="shot-box" data-file="images/github-3.png">
+          <img src="images/github-3.png" alt="GitHub e-posta doğrulama kodu ekranı" />
+          <figcaption>E-posta doğrulama kodu girişi</figcaption>
+        </figure>
+      </article>
+
+      <div class="panel-footer">
+        <p>Hesabınız hazırsa şimdi bilgisayarınıza Git kurulumuna geçin:</p>
+        <div class="next-buttons">
+          <button class="btn-secondary jump-btn" data-target="windows" type="button">Windows Kurulumu →</button>
+          <button class="btn-secondary jump-btn" data-target="macos" type="button">macOS Kurulumu →</button>
+          <button class="btn-secondary jump-btn" data-target="linux" type="button">Linux Kurulumu →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. WINDOWS KURULUMU -->
+    <section id="tab-windows" class="tab-panel">
+      <div class="panel-header">
+        <h2>2. Windows için Git ve Git Bash Kurulumu</h2>
+        <p>Windows'ta resmi Git kurulumunu yaptığınızda <strong>Git Bash</strong> terminali de otomatik olarak yüklenir.</p>
+      </div>
+
+      <article class="step-card">
+        <div class="step-head">
+          <span class="step-num">1</span>
+          <h3>Kurulum dosyasını indirin</h3>
+        </div>
+        <p>
+          <a href="https://git-scm.com/downloads/win" target="_blank" rel="noopener">git-scm.com/downloads/win</a> adresine gidin ve <strong>Click here to download</strong> bağlantısına tıklayarak 64-bit kurulum dosyasını (<code>.exe</code>) indirin.
+        </p>
+        <figure class="shot-box" data-file="images/windows-1.png">
+          <img src="images/windows-1.png" alt="Git for Windows indirme sayfası" />
+          <figcaption>Git for Windows indirme bağlantısı</figcaption>
+        </figure>
+      </article>
+
+      <article class="step-card">
+        <div class="step-head">
+          <span class="step-num">2</span>
+          <h3>Varsayılan Editör Seçimi (Önemli!)</h3>
+        </div>
+        <p>
+          Kurulum sihirbazında <strong>Next</strong> ile ilerleyin. <strong>Choosing the default editor used by Git</strong> ekranına geldiğinizde varsayılan olarak gelen <em>Vim</em> yerine <strong>Use Visual Studio Code as Git's default editor</strong> (yüklüyse) veya <strong>Use the Nano editor by default</strong> seçeneğini işaretleyin.
+        </p>
+        <figure class="shot-box" data-file="images/windows-2.png">
+          <img src="images/windows-2.png" alt="Git kurulumunda varsayılan editör seçimi" />
+          <figcaption>Varsayılan editör olarak Nano veya VS Code seçimi</figcaption>
+        </figure>
+      </article>
+
+      <article class="step-card">
+        <div class="step-head">
+          <span class="step-num">3</span>
+          <h3>Ana Branch Adını <code>main</code> Yapın</h3>
+        </div>
+        <p>
+          <strong>Adjusting the name of the initial branch in new repositories</strong> ekranında ikinci seçeneği (<strong>Override the default branch name for new repositories</strong>) işaretleyip kutucuğun <code>main</code> olduğundan emin olun.
+        </p>
+        <figure class="shot-box" data-file="images/windows-3.png">
+          <img src="images/windows-3.png" alt="İlk branch adını main olarak ayarlama ekranı" />
+          <figcaption>Varsayılan branch adını main yapma</figcaption>
+        </figure>
+      </article>
+
+      <article class="step-card">
+        <div class="step-head">
+          <span class="step-num">4</span>
+          <h3>Diğer Adımları Varsayılan Bırakıp Kurun ve Doğrulayın</h3>
+        </div>
+        <p>
+          Kalan ekranlarda <strong>Next</strong> ve sonunda <strong>Install</strong> diyerek kurulumu tamamlayın. Ardından Başlat menüsünden <strong>Git Bash</strong> uygulamasını açıp şu komutu çalıştırın:
+        </p>
+        <div class="code-box">
+          <pre><code>git --version</code></pre>
+          <button class="copy-btn" type="button">Kopyala</button>
+        </div>
+        <figure class="shot-box" data-file="images/windows-4.png">
+          <img src="images/windows-4.png" alt="Git Bash içinde git --version çıktısı" />
+          <figcaption>Git Bash üzerinde kurulum doğrulaması</figcaption>
+        </figure>
+      </article>
+
+      <div class="panel-footer">
+        <p><code>git version 2.x.x</code> çıktısını gördüyseniz son adıma geçin:</p>
+        <button class="btn-primary jump-btn" data-target="ayarlar" type="button">Adım 3: İlk Ayarlar ve Kontrol →</button>
+      </div>
+    </section>
+
+    <!-- 3. MACOS KURULUMU -->
+    <section id="tab-macos" class="tab-panel">
+      <div class="panel-header">
+        <h2>2. macOS için Git Kurulumu</h2>
+        <p>Mac'te ekstra bir program indirmenize gerek kalmadan yerleşik <strong>Terminal</strong> üzerinden kolayca kurabilirsiniz.</p>
+      </div>
+
+      <article class="step-card">
+        <div class="step-head">
+          <span class="step-num">1</span>
+          <h3>Terminal uygulamasını açın</h3>
+        </div>
+        <p>
+          Klavyeden <code>Cmd + Space</code> tuşlarına basıp Spotlight'ı açın, <strong>Terminal</strong> yazın ve Enter'a basın.
+        </p>
+        <figure class="shot-box" data-file="images/macos-1.png">
+          <img src="images/macos-1.png" alt="macOS Spotlight üzerinden Terminal açma" />
+          <figcaption>Spotlight ile Terminal'i açma</figcaption>
+        </figure>
+      </article>
+
+      <article class="step-card">
+        <div class="step-head">
+          <span class="step-num">2</span>
+          <h3>Git kontrolü yapın / Command Line Tools'u yükleyin</h3>
+        </div>
+        <p>Terminal açıldığında şu komutu yazıp Enter'a basın:</p>
+        <div class="code-box">
+          <pre><code>git --version</code></pre>
+          <button class="copy-btn" type="button">Kopyala</button>
+        </div>
+        <p>
+          Eğer Git yüklü değilse macOS otomatik olarak <em>Command Line Developer Tools</em> kurulum penceresini açacaktır. <strong>Yükle (Install)</strong> butonuna tıklayın ve lisans sözleşmesini onaylayın.
+        </p>
+        <figure class="shot-box" data-file="images/macos-2.png">
+          <img src="images/macos-2.png" alt="macOS Command Line Developer Tools yükleme penceresi" />
+          <figcaption>Command Line Developer Tools kurulum onayı</figcaption>
+        </figure>
+      </article>
+
+      <article class="step-card">
+        <div class="step-head">
+          <span class="step-num">3</span>
+          <h3>Kurulumu doğrulayın</h3>
+        </div>
+        <p>Yükleme tamamlandığında Terminal'de tekrar <code>git --version</code> çalıştırıp sürüm numarasının göründüğünü doğrulayın.</p>
+        <figure class="shot-box" data-file="images/macos-3.png">
+          <img src="images/macos-3.png" alt="macOS Terminal içinde git --version çıktısı" />
+          <figcaption>Terminal üzerinde sürüm doğrulaması</figcaption>
+        </figure>
+      </article>
+
+      <div class="panel-footer">
+        <p>Sürüm numarasını gördüyseniz son adıma geçin:</p>
+        <button class="btn-primary jump-btn" data-target="ayarlar" type="button">Adım 3: İlk Ayarlar ve Kontrol →</button>
+      </div>
+    </section>
+
+    <!-- 4. LINUX KURULUMU -->
+    <section id="tab-linux" class="tab-panel">
+      <div class="panel-header">
+        <h2>2. Linux için Git Kurulumu</h2>
+        <p>Kullandığınız Linux dağıtımının paket yöneticisiyle tek komutta kurabilirsiniz.</p>
+      </div>
+
+      <article class="step-card">
+        <div class="step-head">
+          <span class="step-num">1</span>
+          <h3>Dağıtımınıza uygun komutu çalıştırın</h3>
+        </div>
+        <p>Terminali açın (<code>Ctrl + Alt + T</code>) ve kullandığınız sisteme uygun komutu çalıştırın:</p>
+
+        <h4>Ubuntu / Debian / Linux Mint / Pop!_OS</h4>
+        <div class="code-box">
+          <pre><code>sudo apt update &amp;&amp; sudo apt install git -y</code></pre>
+          <button class="copy-btn" type="button">Kopyala</button>
+        </div>
+
+        <h4>Fedora / RHEL / CentOS Stream</h4>
+        <div class="code-box">
+          <pre><code>sudo dnf install git -y</code></pre>
+          <button class="copy-btn" type="button">Kopyala</button>
+        </div>
+
+        <h4>Arch Linux / Manjaro</h4>
+        <div class="code-box">
+          <pre><code>sudo pacman -S git</code></pre>
+          <button class="copy-btn" type="button">Kopyala</button>
+        </div>
+
+        <figure class="shot-box" data-file="images/linux-1.png">
+          <img src="images/linux-1.png" alt="Linux terminalinde Git kurulumu" />
+          <figcaption>Linux terminalinde kurulum komutu</figcaption>
+        </figure>
+      </article>
+
+      <article class="step-card">
+        <div class="step-head">
+          <span class="step-num">2</span>
+          <h3>Kurulumu doğrulayın</h3>
+        </div>
+        <p>Kurulum bittikten sonra şu komutu çalıştırın:</p>
+        <div class="code-box">
+          <pre><code>git --version</code></pre>
+          <button class="copy-btn" type="button">Kopyala</button>
+        </div>
+        <figure class="shot-box" data-file="images/linux-2.png">
+          <img src="images/linux-2.png" alt="Linux terminalinde git --version çıktısı" />
+          <figcaption>Kurulum doğrulama çıktısı</figcaption>
+        </figure>
+      </article>
+
+      <div class="panel-footer">
+        <p><code>git version</code> çıktısını gördüyseniz son adıma geçin:</p>
+        <button class="btn-primary jump-btn" data-target="ayarlar" type="button">Adım 3: İlk Ayarlar ve Kontrol →</button>
+      </div>
+    </section>
+
+    <!-- 5. İLK AYARLAR VE KONTROL -->
+    <section id="tab-ayarlar" class="tab-panel">
+      <div class="panel-header">
+        <h2>3. İlk Ayarlar ve Son Kontrol (Herkes İçin Zorunlu)</h2>
+        <p>Git'i kurduktan sonra ilk <code>commit</code> işlemini yapabilmeniz için kimlik bilgilerinizi tanıtmanız gerekir.</p>
+      </div>
+
+      <article class="step-card">
+        <div class="step-head">
+          <span class="step-num">1</span>
+          <h3>Adınızı ve GitHub e-postanızı tanımlayın</h3>
+        </div>
+        <p>
+          Terminali (Windows'ta <strong>Git Bash</strong>'i) açın ve aşağıdaki komutları kendi bilgilerinizle düzenleyerek çalıştırın:
+        </p>
+        <div class="code-box">
+          <pre><code>git config --global user.name "Adınız Soyadınız"</code></pre>
+          <button class="copy-btn" type="button">Kopyala</button>
+        </div>
+        <div class="code-box">
+          <pre><code>git config --global user.email "github-epostaniz@ornek.com"</code></pre>
+          <button class="copy-btn" type="button">Kopyala</button>
+        </div>
+        <div class="callout tip">
+          <strong>Önemli:</strong> <code>user.email</code> alanına Adım 1'de GitHub hesabı açarken kullandığınız e-posta adresini yazın; böylece yaptığınız çalışmalar GitHub profilinizde görünür.
+        </div>
+      </article>
+
+      <article class="step-card">
+        <div class="step-head">
+          <span class="step-num">2</span>
+          <h3>Varsayılan dal (branch) adını <code>main</code> yapın</h3>
+        </div>
+        <p>Tüm katılımcılarda yeni projelerin <code>main</code> dalıyla başlaması için şu komutu çalıştırın:</p>
+        <div class="code-box">
+          <pre><code>git config --global init.defaultBranch main</code></pre>
+          <button class="copy-btn" type="button">Kopyala</button>
+        </div>
+      </article>
+
+      <article class="step-card">
+        <div class="step-head">
+          <span class="step-num">3</span>
+          <h3>Her şeyin hazır olduğunu doğrulayın</h3>
+        </div>
+        <p>Aşağıdaki komutu çalıştırdığınızda yazdığınız ad ve e-posta ekranda görünüyorsa bootcamp'e tamamen hazırsınız!</p>
+        <div class="code-box">
+          <pre><code>git config --list</code></pre>
+          <button class="copy-btn" type="button">Kopyala</button>
+        </div>
+        <figure class="shot-box" data-file="images/ayarlar-1.png">
+          <img src="images/ayarlar-1.png" alt="git config --list çıktısı" />
+          <figcaption>Ayarların doğrulandığı terminal ekranı</figcaption>
+        </figure>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Git &amp; GitHub Bootcamp Kurulum Rehberi • Görsele tıklayarak büyütebilirsiniz.</p>
+    </div>
+  </footer>
+
+  <!-- Görsel Büyütme (Lightbox) Modalı -->
+  <div id="lightbox" class="lightbox" hidden aria-hidden="true" role="dialog" aria-label="Görsel Önizleme">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Kapat">&times;</button>
+    <img id="lightbox-img" src="" alt="" />
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
