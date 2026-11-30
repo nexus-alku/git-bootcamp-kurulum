@@ -23,35 +23,41 @@
     </div>
   </header>
 
-  <main class="container">
-    <!-- Ana Seçim Kartları / Sekmeler -->
-    <nav class="tab-grid" aria-label="Kurulum Bölümleri">
-      <button class="tab-btn active" data-tab="github" type="button">
-        <span class="tab-step">Adım 1</span>
-        <span class="tab-title">GitHub Hesabı Açma</span>
-        <span class="tab-desc">Herkes için ortak</span>
-      </button>
-      <button class="tab-btn" data-tab="windows" type="button">
-        <span class="tab-step">Adım 2</span>
-        <span class="tab-title">Windows Kurulumu</span>
-        <span class="tab-desc">Git + Git Bash</span>
-      </button>
-      <button class="tab-btn" data-tab="macos" type="button">
-        <span class="tab-step">Adım 2</span>
-        <span class="tab-title">macOS Kurulumu</span>
-        <span class="tab-desc">Terminal / Xcode Tools</span>
-      </button>
-      <button class="tab-btn" data-tab="linux" type="button">
-        <span class="tab-step">Adım 2</span>
-        <span class="tab-title">Linux Kurulumu</span>
-        <span class="tab-desc">Ubuntu, Fedora, Arch</span>
-      </button>
-      <button class="tab-btn" data-tab="ayarlar" type="button">
-        <span class="tab-step">Adım 3</span>
-        <span class="tab-title">İlk Ayarlar &amp; Kontrol</span>
-        <span class="tab-desc">Herkes için zorunlu</span>
-      </button>
-    </nav>
+  <div class="container page-layout">
+    <!-- Sol Kenar Çubuğu (Sidebar) -->
+    <aside class="sidebar" aria-label="Kurulum Bölümleri">
+      <div class="sidebar-title">Kurulum Adımları</div>
+      <nav class="tab-grid">
+        <button class="tab-btn active" data-tab="github" type="button">
+          <span class="tab-step">Adım 1</span>
+          <span class="tab-title">GitHub Hesabı Açma</span>
+          <span class="tab-desc">Herkes için ortak</span>
+        </button>
+        <button class="tab-btn" data-tab="windows" type="button">
+          <span class="tab-step">Adım 2</span>
+          <span class="tab-title">Windows Kurulumu</span>
+          <span class="tab-desc">Git + Git Bash</span>
+        </button>
+        <button class="tab-btn" data-tab="macos" type="button">
+          <span class="tab-step">Adım 2</span>
+          <span class="tab-title">macOS Kurulumu</span>
+          <span class="tab-desc">Terminal / Xcode Tools</span>
+        </button>
+        <button class="tab-btn" data-tab="linux" type="button">
+          <span class="tab-step">Adım 2</span>
+          <span class="tab-title">Linux Kurulumu</span>
+          <span class="tab-desc">Ubuntu, Fedora, Arch</span>
+        </button>
+        <button class="tab-btn" data-tab="ayarlar" type="button">
+          <span class="tab-step">Adım 3</span>
+          <span class="tab-title">İlk Ayarlar &amp; Kontrol</span>
+          <span class="tab-desc">Herkes için zorunlu</span>
+        </button>
+      </nav>
+    </aside>
+
+    <!-- Sağ Ana İçerik Alanı -->
+    <main class="content-area">
 
     <!-- 1. GITHUB HESABI AÇMA -->
     <section id="tab-github" class="tab-panel active">
@@ -362,7 +368,8 @@
         </figure>
       </article>
     </section>
-  </main>
+    </main>
+  </div>
 
   <footer class="footer">
     <div class="container">

@@ -52,6 +52,9 @@
   tabButtons.forEach((btn) => {
     btn.addEventListener('click', () => {
       activateTab(btn.dataset.tab);
+      if (window.scrollY > 140) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
     });
   });
 
