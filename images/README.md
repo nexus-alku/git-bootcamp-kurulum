@@ -1,13 +1,21 @@
 # Ekran Görüntüsü Dosya Listesi
 
-Aldığınız ekran görüntülerini aşağıdaki dosya isimleriyle bu klasöre (`docs/images/`) kaydettiğinizde web sayfasında otomatik olarak görünecektir.
-
-| Dosya Adı | Hangi Adımın Görseli? |
-|---|---|
-| `github-1.png` | GitHub ana sayfasında **Sign up** butonu |
-| `github-2.png` | E-posta, şifre ve kullanıcı adı giriş ekranı |
-| `github-3.png` | E-posta doğrulama kodu ekranı |
-| `windows-1.png` | `git-scm.com/downloads/win` indirme sayfası |
-| `windows-2.png` | Kurulumda varsayılan editör (Nano / VS Code) seçimi |
-| `windows-3.png` | İlk branch adını `main` olarak ayarlama ekranı |
-| `windows-4.png` | Git Bash üzerinde `git --version` çıktısı |
+| Dosya Adı | Hangi Adımın Görseli? | Durum |
+|---|---|---|
+| `github-1.png` | GitHub ana sayfasında **Sign up** butonu | Bekleniyor |
+| `github-2.png` | E-posta, şifre ve kullanıcı adı giriş ekranı | Bekleniyor |
+| `github-3.png` | E-posta doğrulama kodu ekranı | Bekleniyor |
+| `windows-1.png` | `git-scm.com/downloads/win` — x64 Setup indirme bağlantısı | Eklendi |
+| `windows-2.png` | Lisans bilgilendirme ekranı | Eklendi |
+| `windows-3.png` | Bileşen seçimi (Select Components) | Eklendi |
+| `windows-4.png` | Varsayılan editör ekranı (Vim uyarısı) | Eklendi |
+| `windows-5.png` | Açılır listeden VS Code / Nano seçimi | Eklendi |
+| `windows-6.png` | İlk branch adını `main` yapma | Eklendi |
+| `windows-7.png` | PATH ortam değişkeni ayarı | Eklendi |
+| `windows-8.png` | SSH istemcisi seçimi (Bundled OpenSSH) | Eklendi |
+| `windows-9.png` | HTTPS kütüphanesi seçimi | Eklendi |
+| `windows-10.png` | Satır sonu dönüşümleri | Eklendi |
+| `windows-11.png` | Git Bash terminal emülatörü | Eklendi |
+| `windows-12.png` | `git pull` varsayılan davranışı | Eklendi |
+| `windows-13.png` | Git Credential Manager seçimi | Eklendi |
+| `windows-14.png` | Ekstra seçenekler ve Install butonu | Eklendi |
