@@ -209,10 +209,6 @@
         <p>
           Klavyeden <code>Cmd + Space</code> tuşlarına basıp Spotlight'ı açın, <strong>Terminal</strong> yazın ve Enter'a basın.
         </p>
-        <figure class="shot-box" data-file="images/macos-1.png">
-          <img src="images/macos-1.png" alt="macOS Spotlight üzerinden Terminal açma" />
-          <figcaption>Spotlight ile Terminal'i açma</figcaption>
-        </figure>
       </article>
 
       <article class="step-card">
@@ -228,10 +224,6 @@
         <p>
           Eğer Git yüklü değilse macOS otomatik olarak <em>Command Line Developer Tools</em> kurulum penceresini açacaktır. <strong>Yükle (Install)</strong> butonuna tıklayın ve lisans sözleşmesini onaylayın.
         </p>
-        <figure class="shot-box" data-file="images/macos-2.png">
-          <img src="images/macos-2.png" alt="macOS Command Line Developer Tools yükleme penceresi" />
-          <figcaption>Command Line Developer Tools kurulum onayı</figcaption>
-        </figure>
       </article>
 
       <article class="step-card">
@@ -239,11 +231,11 @@
           <span class="step-num">3</span>
           <h3>Kurulumu doğrulayın</h3>
         </div>
-        <p>Yükleme tamamlandığında Terminal'de tekrar <code>git --version</code> çalıştırıp sürüm numarasının göründüğünü doğrulayın.</p>
-        <figure class="shot-box" data-file="images/macos-3.png">
-          <img src="images/macos-3.png" alt="macOS Terminal içinde git --version çıktısı" />
-          <figcaption>Terminal üzerinde sürüm doğrulaması</figcaption>
-        </figure>
+        <p>Yükleme tamamlandığında Terminal'de tekrar <code>git --version</code> çalıştırın. Aşağıdakine benzer bir çıktı görüyorsanız kurulum tamamdır:</p>
+        <div class="output-box">
+          <span class="output-label">Beklenen Çıktı</span>
+          <pre><code>git version 2.39.5 (Apple Git-154)</code></pre>
+        </div>
       </article>
 
       <div class="panel-footer">
@@ -283,11 +275,6 @@
           <pre><code>sudo pacman -S git</code></pre>
           <button class="copy-btn" type="button">Kopyala</button>
         </div>
-
-        <figure class="shot-box" data-file="images/linux-1.png">
-          <img src="images/linux-1.png" alt="Linux terminalinde Git kurulumu" />
-          <figcaption>Linux terminalinde kurulum komutu</figcaption>
-        </figure>
       </article>
 
       <article class="step-card">
@@ -300,10 +287,10 @@
           <pre><code>git --version</code></pre>
           <button class="copy-btn" type="button">Kopyala</button>
         </div>
-        <figure class="shot-box" data-file="images/linux-2.png">
-          <img src="images/linux-2.png" alt="Linux terminalinde git --version çıktısı" />
-          <figcaption>Kurulum doğrulama çıktısı</figcaption>
-        </figure>
+        <div class="output-box">
+          <span class="output-label">Beklenen Çıktı</span>
+          <pre><code>git version 2.43.0</code></pre>
+        </div>
       </article>
 
       <div class="panel-footer">
@@ -357,15 +344,17 @@
           <span class="step-num">3</span>
           <h3>Her şeyin hazır olduğunu doğrulayın</h3>
         </div>
-        <p>Aşağıdaki komutu çalıştırdığınızda yazdığınız ad ve e-posta ekranda görünüyorsa bootcamp'e tamamen hazırsınız!</p>
+        <p>Aşağıdaki komutu çalıştırdığınızda yazdığınız ad, e-posta ve <code>main</code> ayarı ekranda görünüyorsa bootcamp'e tamamen hazırsınız!</p>
         <div class="code-box">
-          <pre><code>git config --list</code></pre>
+          <pre><code>git config --global --list</code></pre>
           <button class="copy-btn" type="button">Kopyala</button>
         </div>
-        <figure class="shot-box" data-file="images/ayarlar-1.png">
-          <img src="images/ayarlar-1.png" alt="git config --list çıktısı" />
-          <figcaption>Ayarların doğrulandığı terminal ekranı</figcaption>
-        </figure>
+        <div class="output-box">
+          <span class="output-label">Beklenen Çıktı</span>
+          <pre><code>user.name=Adınız Soyadınız
+user.email=github-epostaniz@ornek.com
+init.defaultbranch=main</code></pre>
+        </div>
       </article>
     </section>
     </main>
